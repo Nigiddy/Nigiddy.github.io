@@ -16,9 +16,9 @@ Currently exploring **Linux**, **Git**, and **software development fundamentals*
 ---
 
 ## 🛠️ Tech Stack (So Far)
-- **Languages:** Python, HTML (learning)
+- **Languages:** Python
 - **Tools:** Git, GitHub, VS Code
-- **OS:** Linux (Ubuntu / other distros)
+- **OS:** Linux (Mint)
 
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
